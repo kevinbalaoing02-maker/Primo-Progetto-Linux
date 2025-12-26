@@ -1,0 +1,1 @@
+print("Ciao GitHub, questo è il mio primo commit da Linux")
